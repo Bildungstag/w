@@ -1,1 +1,1 @@
-window.__TARGET = "https://hand-registrar-francis-disciplines.trycloudflare.com";
+window.__TARGET = "https://evans-category-consumers-considerations.trycloudflare.com";
